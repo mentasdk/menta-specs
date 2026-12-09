@@ -1,0 +1,74 @@
+{
+  "name": "MentaWXminiAdapter",
+  "version": "7.06.11",
+  "summary": "MentaWXminiAdapter.",
+  "description": "This is the MentaWXminiAdapter. Please proceed to https://www.mentamob.com for more information.",
+  "homepage": "https://www.mentamob.com/",
+  "license": "Custom",
+  "authors": {
+    "menta": "wangzeyong@mentamob.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaWXminiAdapter/7.06.11/MentaWXminiAdapter-7.06.11-8B37BF3F-15B5-4BED-8DE9-9BC36F514888.tar.bz2",
+    "sha256": "a0f0e75d0a29c20eb78035089b61877c19a857c98a25c9ee259e0191a7e2577d",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "frameworks": [
+    "AVFoundation",
+    "Accelerate",
+    "AdSupport",
+    "AudioToolbox",
+    "CoreGraphics",
+    "CoreImage",
+    "CoreLocation",
+    "CoreMedia",
+    "CoreMotion",
+    "CoreTelephony",
+    "CoreText",
+    "ImageIO",
+    "JavaScriptCore",
+    "MapKit",
+    "MediaPlayer",
+    "MobileCoreServices",
+    "QuartzCore",
+    "Security",
+    "StoreKit",
+    "SystemConfiguration",
+    "UIKit"
+  ],
+  "libraries": [
+    "bz2",
+    "c++",
+    "c++abi",
+    "iconv",
+    "resolv",
+    "sqlite3",
+    "xml2",
+    "z"
+  ],
+  "weak_frameworks": [
+    "WebKit",
+    "AppTrackingTransparency"
+  ],
+  "static_framework": true,
+  "dependencies": {
+    "MentaVlionBaseSDK": [
+      "= 7.06.11"
+    ],
+    "MentaUnifiedSDK": [
+      "= 7.06.11"
+    ],
+    "WechatOpenSDK-XCFramework": [
+      ">= 0"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaWXminiAdapter.xcframework"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}
