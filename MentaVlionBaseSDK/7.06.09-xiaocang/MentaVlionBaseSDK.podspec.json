@@ -1,0 +1,54 @@
+{
+  "name": "MentaVlionBaseSDK",
+  "version": "7.06.09-xiaocang",
+  "summary": "MentaVlionBaseSDK",
+  "description": "This is the MentaVlionBaseSDK. Please proceed to https://www.mentamob.com for more information.",
+  "homepage": "https://www.mentamob.com",
+  "license": "Custom",
+  "authors": {
+    "advlion": "mentasdk.vip@gmail.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaVlionBaseSDK/7.06.09-xiaocang/MentaVlionBaseSDK-7.06.09-xiaocang-CB3521A5-F12F-4919-B6BB-9FF7FA94B758.tar.bz2",
+    "sha256": "535a58a2c4d8a8fa3e56f8a28b60bf295abec0473439a0c33315d0a2afc592a7",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "frameworks": [
+    "AVFoundation",
+    "Accelerate",
+    "AdSupport",
+    "CoreLocation",
+    "CoreMedia",
+    "CoreMotion",
+    "CoreTelephony",
+    "MessageUI",
+    "MobileCoreServices",
+    "SafariServices",
+    "StoreKit",
+    "SystemConfiguration"
+  ],
+  "libraries": [
+    "c++",
+    "sqlite3",
+    "z"
+  ],
+  "weak_frameworks": [
+    "WebKit",
+    "AppTrackingTransparency"
+  ],
+  "static_framework": true,
+  "vendored_frameworks": [
+    "MentaVlionBaseSDK.xcframework"
+  ],
+  "resources": [
+    "MVBaseSDK.bundle"
+  ],
+  "dependencies": {
+  },
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}

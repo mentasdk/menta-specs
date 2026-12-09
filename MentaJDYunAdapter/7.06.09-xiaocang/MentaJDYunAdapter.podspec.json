@@ -1,0 +1,54 @@
+{
+  "name": "MentaJDYunAdapter",
+  "version": "7.06.09-xiaocang",
+  "summary": "MentaJDYunAdapter.",
+  "description": "This is the MentaVlionAdapter. Please proceed to https://www.mentamob.com for more information.",
+  "homepage": "https://www.mentamob.com/",
+  "license": "Custom",
+  "authors": {
+    "menta": "mentasdk.vip@gmail.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaJDYunAdapter/7.06.09-xiaocang/MentaJDYunAdapter-7.06.09-xiaocang-A3EDD45C-5CC8-4758-950D-07656932A1C0.tar.bz2",
+    "sha256": "61d6020581876cc750c79e3587befc09405136adb30084345a0bbc57af55289a",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "frameworks": [
+    "Accelerate",
+    "CoreLocation",
+    "CoreMotion",
+    "CoreServices",
+    "CoreTelephony",
+    "ImageIO",
+    "MapKit",
+    "Photos",
+    "UIKit"
+  ],
+  "libraries": [
+    "sqlite3",
+    "z"
+  ],
+  "weak_frameworks": [
+    "AdSupport",
+    "WebKit",
+    "AppTrackingTransparency"
+  ],
+  "static_framework": true,
+  "dependencies": {
+    "MentaUnifiedSDK": [
+      "= 7.06.09-xiaocang"
+    ],
+    "JADYun": [
+      "= 2.6.8"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaJDYunAdapter.xcframework"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}
