@@ -1,0 +1,50 @@
+{
+  "name": "MentaUnifiedSDK",
+  "version": "7.06.10-xiaocang",
+  "summary": "MentaUnifiedSDK.",
+  "description": "This is the Menta Ad SDK. Please proceed to https://www.mentamob.com for more information.",
+  "homepage": "https://www.mentamob.com/",
+  "license": "Custom",
+  "authors": {
+    "menta": "mentasdk.vip@gmail.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaUnifiedSDK/7.06.10-xiaocang/MentaUnifiedSDK-7.06.10-xiaocang-F51B11DB-8964-4A6F-A9FB-4954A1FA0E85.tar.bz2",
+    "sha256": "a96c28866cfbabfcf198e0b080b2a80ca45c94624bd6324a073908cbe34edd84",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "frameworks": [
+    "AVFoundation",
+    "CoreLocation",
+    "CoreMedia",
+    "CoreMotion",
+    "CoreTelephony",
+    "MessageUI",
+    "SafariServices",
+    "StoreKit",
+    "SystemConfiguration"
+  ],
+  "libraries": [
+    "c++"
+  ],
+  "weak_frameworks": [
+    "AdSupport",
+    "WebKit",
+    "AppTrackingTransparency"
+  ],
+  "static_framework": true,
+  "dependencies": {
+    "MentaVlionBaseSDK": [
+      "= 7.06.10-xiaocang"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaUnifiedSDK.xcframework"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}

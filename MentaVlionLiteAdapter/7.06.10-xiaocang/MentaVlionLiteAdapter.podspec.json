@@ -1,0 +1,73 @@
+{
+  "name": "MentaVlionLiteAdapter",
+  "version": "7.06.10-xiaocang",
+  "summary": "MentaVlionLiteAdapter.",
+  "description": "The lightweight MentaVlion adapter without bundled third-party adapters.",
+  "homepage": "https://www.mentamob.com/",
+  "license": "Custom",
+  "authors": {
+    "menta": "mentasdk.vip@gmail.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaVlionLiteAdapter/7.06.10-xiaocang/MentaVlionLiteAdapter-7.06.10-xiaocang-007F48C9-FB08-434C-8C1C-E3A3D481991F.tar.bz2",
+    "sha256": "5f330f6a478c4bdeb4d2b44f73585f225c746eb55d3e1c2adb0f467f513bf051",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "frameworks": [
+    "AVFoundation",
+    "Accelerate",
+    "AdSupport",
+    "AudioToolbox",
+    "CoreGraphics",
+    "CoreImage",
+    "CoreLocation",
+    "CoreMedia",
+    "CoreMotion",
+    "CoreServices",
+    "CoreTelephony",
+    "CoreText",
+    "ImageIO",
+    "JavaScriptCore",
+    "MapKit",
+    "MediaPlayer",
+    "MobileCoreServices",
+    "Photos",
+    "QuartzCore",
+    "Security",
+    "StoreKit",
+    "SystemConfiguration",
+    "UIKit"
+  ],
+  "libraries": [
+    "bz2",
+    "c++",
+    "c++abi",
+    "iconv",
+    "resolv",
+    "sqlite3",
+    "xml2",
+    "z"
+  ],
+  "weak_frameworks": [
+    "WebKit",
+    "AppTrackingTransparency"
+  ],
+  "static_framework": true,
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC $(inherited) -ObjC"
+  },
+  "dependencies": {
+    "MentaUnifiedSDK": [
+      "= 7.06.10-xiaocang"
+    ],
+    "MentaVlionSDK": [
+      "= 7.06.10-xiaocang"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaVlionLiteAdapter.xcframework"
+  ]
+}

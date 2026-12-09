@@ -1,0 +1,43 @@
+{
+  "name": "MentaMeiShuAdapter",
+  "version": "7.06.10-xiaocang",
+  "summary": "Menta adapter for the MeiShu advertising SDK.",
+  "description": "Integrates MeiShu splash, banner, interstitial, rewarded video and native ads with MentaUnifiedSDK.",
+  "homepage": "https://www.mentamob.com/",
+  "license": "Custom",
+  "authors": {
+    "menta": "mentasdk.vip@gmail.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaMeiShuAdapter/7.06.10-xiaocang/MentaMeiShuAdapter-7.06.10-xiaocang-B34614D0-2BFC-44C8-B8EA-BDC477089BEB.tar.bz2",
+    "sha256": "e48c25c14b0dcd94f8e7ce0db45ec4d39438dc846aaa7fa6c2ad2d82807e8d7b",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "static_framework": true,
+  "frameworks": [
+    "UIKit"
+  ],
+  "weak_frameworks": [
+    "AppTrackingTransparency"
+  ],
+  "dependencies": {
+    "MentaVlionBaseSDK": [
+      "= 7.06.10-xiaocang"
+    ],
+    "MentaUnifiedSDK": [
+      "= 7.06.10-xiaocang"
+    ],
+    "MSMobAdSDK/MS": [
+      "= 2.7.28.0"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaMeiShuAdapter.xcframework"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}
