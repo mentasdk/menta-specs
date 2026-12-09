@@ -1,0 +1,36 @@
+{
+  "authors" : {
+    "menta" : "mentasdk.vip@gmail.com"
+  },
+  "dependencies" : {
+    "MentaUnifiedSDK" : [
+      "7.06.10-xiaocang"
+    ],
+    "MentaVlionBaseSDK" : [
+      "7.06.10-xiaocang"
+    ],
+    "MentaVlionSDK" : [
+      "7.06.10-xiaocang"
+    ]
+  },
+  "description" : "Menta Combo Lite SDK provides task advertising and task progress management.",
+  "homepage" : "https://www.mentamob.com/",
+  "license" : "Custom",
+  "name" : "MentaComboLiteSDK",
+  "platforms" : {
+    "ios" : "12.0"
+  },
+  "source" : {
+    "flatten" : false,
+    "http" : "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaComboLiteSDK/1.0.0.4-xiaocan/MentaComboLiteSDK-1.0.0.4-xiaocan-95A42FE9-6C0D-42CF-89E9-8398154B6147.tar.bz2",
+    "sha256" : "14f1a19355d5ce7897bd88413032d243af73b4819decfe4d44abb815bfb24f94"
+  },
+  "static_framework" : true,
+  "summary" : "Menta Combo Lite iOS task advertising SDK.",
+  "user_target_xcconfig" : {
+    "OTHER_LDFLAGS" : "$(inherited) -ObjC"
+  },
+  "vendored_frameworks" : "MentaComboLiteSDK.xcframework",
+  "version" : "1.0.0.4-xiaocan",
+  "weak_frameworks" : "AppTrackingTransparency"
+}
