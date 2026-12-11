@@ -1,0 +1,68 @@
+{
+  "name": "MentaVlionSDK",
+  "version": "7.06.12",
+  "summary": "advlion",
+  "description": "advlion SDK",
+  "homepage": "https://github.com/shicymenta/MentaVlionSDK",
+  "license": "Custom",
+  "authors": {
+    "wzy": "mentasdk.vip@gmail.com"
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaVlionSDK/7.06.12/MentaVlionSDK-7.06.12-068E2574-8524-4753-B13B-7B012D8C4666.tar.bz2",
+    "sha256": "f8ca0458b214819566aaf568a8b64bb48e8714f1b8618674060e7241f0e1de97",
+    "flatten": false
+  },
+  "frameworks": [
+    "AVFoundation",
+    "Accelerate",
+    "AdSupport",
+    "AudioToolbox",
+    "CoreGraphics",
+    "CoreImage",
+    "CoreLocation",
+    "CoreMedia",
+    "CoreMotion",
+    "CoreTelephony",
+    "CoreText",
+    "ImageIO",
+    "JavaScriptCore",
+    "MapKit",
+    "MediaPlayer",
+    "MobileCoreServices",
+    "QuartzCore",
+    "Security",
+    "StoreKit",
+    "SystemConfiguration",
+    "UIKit",
+    "WebKit"
+  ],
+  "libraries": [
+    "bz2",
+    "c++",
+    "c++abi",
+    "iconv",
+    "resolv",
+    "sqlite3",
+    "xml2",
+    "z"
+  ],
+  "static_framework": true,
+  "dependencies": {
+    "MentaVlionBaseSDK": [
+      "= 7.06.12"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaVlionSDK.xcframework"
+  ],
+  "weak_frameworks": [
+    "AppTrackingTransparency"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}

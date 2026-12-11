@@ -1,0 +1,39 @@
+{
+  "name": "MentaLingYeAdapter",
+  "version": "7.06.12",
+  "summary": "MentaLingYeAdapter.",
+  "description": "This is the MentaLingYeAdapter. Please proceed to https://www.mentamob.com for more information.",
+  "homepage": "https://www.mentamob.com/",
+  "license": "Custom",
+  "authors": {
+    "menta": "mentasdk.vip@gmail.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaLingYeAdapter/7.06.12/MentaLingYeAdapter-7.06.12-36FD8F72-CF26-4EF7-91CD-09956B55C784.tar.bz2",
+    "sha256": "edf1d82d390f7d9696057f2e38845448a09d0b22dc2ad05312c8dd6dcc17b333",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "weak_frameworks": [
+    "AdSupport",
+    "WebKit",
+    "AppTrackingTransparency"
+  ],
+  "static_framework": true,
+  "dependencies": {
+    "MentaUnifiedSDK": [
+      "= 7.06.12"
+    ],
+    "LYMobSDK": [
+      "= 1.0.7"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaLingYeAdapter.xcframework"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}
