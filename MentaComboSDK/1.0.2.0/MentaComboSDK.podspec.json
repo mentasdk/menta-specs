@@ -1,0 +1,35 @@
+{
+  "authors" : {
+    "menta" : "mentasdk.vip@gmail.com"
+  },
+  "dependencies" : {
+    "MentaComboLiteSDK" : [
+      ">= 1.0.2.0"
+    ],
+    "NTESQuickPass" : [
+
+    ]
+  },
+  "description" : "Menta Combo SDK provides task, membership, wallet and user authentication services.",
+  "homepage" : "https://www.mentamob.com/",
+  "libraries" : "c++",
+  "license" : "Custom",
+  "name" : "MentaComboSDK",
+  "platforms" : {
+    "ios" : "12.0"
+  },
+  "resources" : "MentaComboSDK.bundle",
+  "source" : {
+    "flatten" : false,
+    "http" : "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaComboSDK/1.0.2.0/MentaComboSDK-1.0.2.0-18D69214-74D2-4DAD-B740-9784A9D1C970.tar.bz2",
+    "sha256" : "77a2df612aff981331918df8f46c9e3047e201f479a717ee5b4a1247a4918c6c"
+  },
+  "static_framework" : true,
+  "summary" : "Menta Combo iOS SDK.",
+  "user_target_xcconfig" : {
+    "OTHER_LDFLAGS" : "$(inherited) -ObjC"
+  },
+  "vendored_frameworks" : "MentaComboSDK.xcframework",
+  "version" : "1.0.2.0",
+  "weak_frameworks" : "AppTrackingTransparency"
+}
