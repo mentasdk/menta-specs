@@ -6,7 +6,7 @@ Pod::Spec.new do |s|
   s.homepage         = 'https://github.com/wzy2010416033@163.com/Menta-Global'
   s.license          = 'Custom'
   s.author           = { 'menta' => 'mentasdk.vip@gmail.com' }
-  s.source = { :http => 'https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaMediationGlobal/1.0.39/MentaMediationGlobal-1.0.39-20261222103533.tar.bz2' } 
+  s.source = { :http => 'https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaMediationGlobal/1.0.39/MentaMediationGlobal-1.0.39-20261222104318.tar.bz2' } 
 
   s.ios.deployment_target = '11.0'
 
