@@ -1,0 +1,54 @@
+{
+  "name": "MentaGDTAdapter",
+  "version": "7.06.15",
+  "summary": "MentaJDYunAdapter.",
+  "description": "This is the MentaVlionAdapter. Please proceed to https://www.mentamob.com for more information.",
+  "homepage": "https://www.mentamob.com/",
+  "license": "Custom",
+  "authors": {
+    "menta": "mentasdk.vip@gmail.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaGDTAdapter/7.06.15/MentaGDTAdapter-7.06.15-A853D533-8FEA-465D-B144-DEE80D4D088E.tar.bz2",
+    "sha256": "2ac1b96c07d91fc08838c4183c2227c8c5b64b9559de8a047ee2c47dbe02ba9a",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "frameworks": [
+    "Accelerate",
+    "CoreLocation",
+    "CoreMotion",
+    "CoreServices",
+    "CoreTelephony",
+    "ImageIO",
+    "MapKit",
+    "Photos",
+    "UIKit"
+  ],
+  "libraries": [
+    "sqlite3",
+    "z"
+  ],
+  "weak_frameworks": [
+    "AdSupport",
+    "WebKit",
+    "AppTrackingTransparency"
+  ],
+  "static_framework": true,
+  "dependencies": {
+    "MentaUnifiedSDK": [
+      "= 7.06.15"
+    ],
+    "GDTMobSDK": [
+      ">= 0"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaGDTAdapter.xcframework"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}

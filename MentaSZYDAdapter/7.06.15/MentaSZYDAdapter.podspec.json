@@ -1,0 +1,43 @@
+{
+  "name": "MentaSZYDAdapter",
+  "version": "7.06.15",
+  "summary": "Menta adapter for the AdGain advertising SDK.",
+  "description": "Integrates AdGain splash, banner, interstitial, rewarded video and native ads with MentaUnifiedSDK.",
+  "homepage": "https://www.mentamob.com/",
+  "license": "Custom",
+  "authors": {
+    "menta": "mentasdk.vip@gmail.com"
+  },
+  "source": {
+    "http": "https://bj-menta-sdk.oss-cn-beijing.aliyuncs.com/iOS/MentaSZYDAdapter/7.06.15/MentaSZYDAdapter-7.06.15-089906E4-7C14-4D2E-9E48-98C4AE824520.tar.bz2",
+    "sha256": "f8904f473ae6b285535de86270297e047f7445a057c03f5f0a280e41a50447b3",
+    "flatten": false
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "static_framework": true,
+  "frameworks": [
+    "UIKit"
+  ],
+  "weak_frameworks": [
+    "AppTrackingTransparency"
+  ],
+  "dependencies": {
+    "MentaVlionBaseSDK": [
+      "= 7.06.15"
+    ],
+    "MentaUnifiedSDK": [
+      "= 7.06.15"
+    ],
+    "AdGainSDK": [
+      "= 4.2.8.8"
+    ]
+  },
+  "vendored_frameworks": [
+    "MentaSZYDAdapter.xcframework"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}
